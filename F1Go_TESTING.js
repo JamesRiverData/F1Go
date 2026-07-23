@@ -1,4 +1,4 @@
-console.log("Version 1.62 2026-05-16 at 3:12 pm");
+console.log("Version 1.62 2026-07-23 at 9:15 am");
 // Imports at the top
 import { dropDownCaps } from './dropDownCaps.js';
 import { hideElement } from './hideElement.js';
@@ -15,8 +15,7 @@ import { hidePastCheckboxes } from './hidePastCheckboxes.js';
 import { toggleRadioExclude } from './toggleRadioExclude.js';
 import { toggleRadioInclude } from './toggleRadioInclude.js';
 import { applyBlackoutsToCalendar } from './applyBlackoutsToCalendar.js';
-//import { radioMoneyButtonCaps } from './radioMoneyButtonCaps.js';
-//import { populateFieldAfterDateTime, scheduleMultipleFieldPopulations } from './fieldHidePopulateWithTextAfterDate.js';
+import { populateFieldAfterDateTime } from '/populateFieldAfterDateTime.js';
 
 // Console logs for debugging
 console.log('F1Go.js has been loaded');
@@ -38,15 +37,8 @@ globalThis.hidePastCheckboxes = hidePastCheckboxes;
 globalThis.toggleRadioExclude = toggleRadioExclude;
 globalThis.toggleRadioInclude = toggleRadioInclude;
 globalThis.applyBlackoutsToCalendar = applyBlackoutsToCalendar;
-//globalThis.scheduleMultipleFieldPopulations = scheduleMultipleFieldPopulations;
-//globalThis.populateFieldAfterDateTime = populateFieldAfterDateTime;
-
-console.log("Version .01 2026-06-04 at 12:42 pm");
-
-import { populateFieldAfterDateTime, scheduleMultipleFieldPopulations } from '/fieldHidePopulateWithTextAfterDate.js';
+globalThis.populateFieldAfterDateTime = populateFieldAfterDateTime;
 
 // Console logs for debugging
 console.log('F1Go.js has been loaded');
 
-globalThis.scheduleMultipleFieldPopulations = scheduleMultipleFieldPopulations;
-globalThis.populateFieldAfterDateTime = populateFieldAfterDateTime;
