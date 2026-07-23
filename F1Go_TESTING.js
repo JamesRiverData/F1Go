@@ -15,7 +15,7 @@ import { hidePastCheckboxes } from './hidePastCheckboxes.js';
 import { toggleRadioExclude } from './toggleRadioExclude.js';
 import { toggleRadioInclude } from './toggleRadioInclude.js';
 import { applyBlackoutsToCalendar } from './applyBlackoutsToCalendar.js';
-import { populateFieldAfterDateTime } from '/populateFieldAfterDateTime.js';
+import { populateFieldAfterDateTime } from './populateFieldAfterDateTime.js';
 
 // Console logs for debugging
 console.log('F1Go.js has been loaded');
