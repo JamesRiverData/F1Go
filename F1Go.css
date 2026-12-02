@@ -312,3 +312,11 @@
 #mb-formbuilder-container .form-group .ss__placeholder {
     color: #666 !important;
 }
+
+/* This makes the First Name and Last Name appear smaller below the boxes instead of above...if this breaks the forms, remove immediately!!! */
+#mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group .control-label.field-label {
+    position: absolute !important;
+    top: 50px;
+    left: 10px;
+    font-weight: 600 !important;
+}
