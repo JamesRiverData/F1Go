@@ -212,7 +212,7 @@
         white-space: none;
     
     }
-    #mb-formbuilder-container .fbTheme .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label, #mb-formbuilder-container .fbTheme .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label, #mb-formbuilder-container .field-controls .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label, #mb-formbuilder-container .field-controls .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label, #mb-formbuilder-container .formView .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label, #mb-formbuilder-container .formView .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label {
+#mb-formbuilder-container .fbTheme .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label not[field-template-name=person-name], #mb-formbuilder-container .fbTheme .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label, #mb-formbuilder-container .field-controls .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label, #mb-formbuilder-container .field-controls .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label, #mb-formbuilder-container .formView .complex-field .form-group.col-xs-12.col-sm-6 .control-label.field-label, #mb-formbuilder-container .formView .complex-field .form-group.col-xs-6.col-sm-3 .control-label.field-label {
         width: calc(100%)!important;
         position: initial!important;
         font-size: medium!important;
