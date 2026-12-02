@@ -314,9 +314,13 @@
 }
 
 /* This makes the First Name and Last Name appear smaller below the boxes instead of above...if this breaks the forms, remove immediately!!! */
-#mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group .control-label.field-label {
+#mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group .control-label.field-label,#mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group[inFocus] .control-label.field-label {
     position: absolute !important;
-    top: 50px;
-    left: 5px;
+    top: 50px !important;
+    left: 5px !important;
     font-weight: 600 !important;
+}
+
+#mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group span.help-block.has-error.error-msg {
+    margin-top: 15px !important;
 }
