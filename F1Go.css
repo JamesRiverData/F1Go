@@ -317,6 +317,6 @@
 #mb-formbuilder-container .fbTheme [field-template-name=person-name] .complex-field .form-group .control-label.field-label {
     position: absolute !important;
     top: 50px;
-    left: 10px;
+    left: 5px;
     font-weight: 600 !important;
 }
